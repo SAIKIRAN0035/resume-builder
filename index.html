@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI-Powered Resume Builder</title>
+    <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+    <header id="header">
+        <nav class="navbar">
+            <div class="logo">ResumeBuilderPro</div>
+            <ul class="nav-links">
+                <li><a href="#builder">Build</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="header-content">
+            <h1>AI-Powered Resume Builder</h1>
+            <p>Create your professional resume with drag-and-drop ease</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <section id="builder">
+            <!-- Profile Section -->
+            <div class="section-box animate-fade" id="profile-section">
+                <h2 class="section-title">Profile</h2>
+                <input type="file" id="profile-picture" accept="image/*" class="input-file">
+                <input type="text" placeholder="Full Name" class="input-field">
+                <input type="text" placeholder="Job Title" class="input-field">
+            </div>
+
+            <!-- Skills Section -->
+            <div class="section-box animate-fade" id="skills-section">
+                <h2 class="section-title">Skills</h2>
+                <div id="skills-container" class="skills-box">
+                    <!-- Skills will be added here dynamically -->
+                </div>
+                <input type="text" id="skill-input" placeholder="Add a skill" class="input-field">
+                <button id="add-skill-btn" class="btn-primary">+ Add Skill</button>
+            </div>
+
+            <!-- Job Experience Section -->
+            <div class="section-box animate-fade" id="experience-section">
+                <h2 class="section-title">Job Experience</h2>
+                <div id="experience-container" class="experience-box">
+                    <!-- Experiences will be added here dynamically -->
+                </div>
+                <textarea id="experience-input" placeholder="Add your job experience" class="textarea-field"></textarea>
+                <button id="add-experience-btn" class="btn-primary">+ Add Experience</button>
+            </div>
+
+            <!-- Resume Preview Section -->
+            <div class="section-box animate-fade" id="resume-preview">
+                <h2 class="section-title">Resume Preview</h2>
+                <div class="drop-zone" ondragover="highlightDropZone(event)" ondragleave="unhighlightDropZone(event)">
+                    Drag and drop sections here to customize your resume.
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="footer">
+        <p>&copy; 2025 Saikiran Reddy Yarava. All Rights Reserved.</p>
+    </footer>
+
+    <script src="assets/script.js"></script>
+</body>
+</html>
